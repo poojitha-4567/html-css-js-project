@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobConnect - Job Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">JobConnect</div>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#jobs">Jobs</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="themeBtn">🌙</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+
+            <h1>Find Your Dream Job</h1>
+
+            <p>
+                Search for the right job and start your career.
+            </p>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="jobSearch"
+                    placeholder="Job title or keyword"
+                >
+
+                <input
+                    type="text"
+                    id="locationSearch"
+                    placeholder="Location"
+                >
+
+                <button id="searchBtn">Search Jobs</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="jobs" class="jobs-section">
+
+        <h2>Latest Job Opportunities</h2>
+        <div class="filter-buttons">
+    <button onclick="filterJobs('All')">All Jobs</button>
+    <button onclick="filterJobs('IT')">IT Jobs</button>
+    <button onclick="filterJobs('Non-IT')">Non-IT Jobs</button>
+</div>
+
+        <div id="jobContainer" class="job-container">
+        </div>
+
+    </section>
+
+    <section id="about" class="about-section">
+
+        <h2>About JobConnect</h2>
+
+        <p>
+            JobConnect helps job seekers find suitable job opportunities
+            based on their skills, location and interests.
+        </p>
+
+    </section>
+
+    <section id="contact" class="contact-section">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: jobconnect@example.com</p>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
